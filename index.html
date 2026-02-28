@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Moments Photography</title>
+    <meta name="description"
+        content="Cinematic wedding & events photography by Manoj. Capturing your timeless connections.">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Cinematic Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Oswald:wght@300;400;500;700&family=Pinyon+Script&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="loading">
+    <!-- Scroll Progress Indicator -->
+    <div id="scrollProgress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Entrance Loader (Curtain Reveal) -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-curtain left" id="loaderLeft"></div>
+        <div class="loader-curtain right" id="loaderRight"></div>
+        <div class="loader-content">
+            <h1 class="loader-text">Magic <span class="script-font">Moments</span></h1>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="cinema-nav" id="navbar">
+        <a href="#" class="brand-logo" style="font-size: 1.2rem;">
+            <span>Magic</span>Momentsphotography
+        </a>
+        <div class="nav-links">
+            <a href="#portfolio" class="nav-item">Portfolio</a>
+            <a href="#services" class="nav-item">Services</a>
+            <a href="#about" class="nav-item">Manoj</a>
+            <a href="#contact" class="nav-item">Book</a>
+        </div>
+        <div class="social-links-nav" style="display: flex; align-items: center; gap: 1rem;">
+            <a href="https://www.instagram.com/magicmomentsphotography4u/" target="_blank"><i
+                    data-lucide="instagram"></i></a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Split Hero Section -->
+        <section class="split-hero" id="home">
+            <div class="hero-left">
+                <div class="hero-content">
+                    <p class="hero-kicker reveal-text">Colombo, Sri Lanka based</p>
+                    <h1 class="hero-headline reveal-text" style="transition-delay: 0.1s;">
+                        Cinematic<br>
+                        <span class="script-font accent-color">Romance</span>
+                    </h1>
+                    <p class="hero-desc reveal-text" style="transition-delay: 0.2s;">
+                        We go beyond capturing smiles. We document the profound, unspoken connections through high-end,
+                        cinematic storytelling.
+                    </p>
+                    <div class="hero-actions reveal-text" style="transition-delay: 0.3s;">
+                        <a href="#portfolio" class="btn-cinema">View the Art</a>
+                        <a href="#contact" class="link-cinema">Inquire Availability <i
+                                data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <!-- Cinematic Glance Carousel -->
+                <div class="hero-img-wrap parallax-wrap" id="heroCarousel">
+                    <img src="assets/magic_8.jpg" alt="Cinematic Sunset Wedding Silhouette"
+                        class="carousel-img align-bottom active">
+                    <img src="assets/magic_3.jpg" alt="Couple Close Up" class="carousel-img align-top">
+                    <img src="assets/magic_9.jpg" alt="Outdoor Sunset Walk" class="carousel-img align-top">
+                    <img src="assets/magic_1.jpg" alt="Couple Portraits" class="carousel-img align-top">
+                    <div class="img-overlay-dark"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artistic Philosophy Quote -->
+        <section class="philosophy-quote">
+            <div class="quote-container fade-in-scroll">
+                <i data-lucide="quote" class="quote-icon"></i>
+                <blockquote>
+                    "Your memories shouldn't just be viewed.<br>They should be <span class="accent-color">felt</span>."
+                </blockquote>
+                <cite>— Manoj, Visionary</cite>
+            </div>
+        </section>
+
+        <!-- Floating Parallax Gallery -->
+        <section class="floating-gallery" id="portfolio">
+            <div class="section-title-wrap fade-in-scroll">
+                <h2 class="section-title">Selected <span class="script-font">Frames</span></h2>
+                <div class="title-line"></div>
+            </div>
+
+            <!-- Authentic Text-Free Images Only -->
+            <!-- Expanded Masonry/Floating Gallery -->
+            <div class="gallery-wrapper expanded-gallery">
+
+                <div class="gallery-column col-1">
+                    <div class="frame frame-large parallax-item" data-speed="0.05">
+                        <img src="assets/magic_1.jpg" alt="Couple Portrait">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+
+                    <div class="frame frame-tall parallax-item" data-speed="0.08">
+                        <img src="assets/magic_9.jpg" alt="Outdoor Couple Portrait">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+                    <div class="frame frame-medium parallax-item" data-speed="0.14">
+                        <img src="assets/magic_4.jpg" alt="Bride Details">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+                </div>
+
+                <div class="gallery-column col-2" style="margin-top: 15vh;">
+
+                    <div class="frame frame-medium parallax-item" data-speed="0.15">
+                        <img src="assets/magic_5.jpg" alt="Bride Portrait">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+
+                    <div class="frame frame-tall parallax-item" data-speed="0.08">
+                        <img src="assets/new_bride.png" alt="Exquisite Bride Portrait">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+
+                    <div class="frame frame-large parallax-item" data-speed="0.1">
+                        <img src="assets/magic_10.jpg" alt="Ceremony Moments">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+                </div>
+
+                <div class="gallery-column col-3" style="margin-top: -5vh;">
+                    <div class="frame frame-large parallax-item" data-speed="0.06">
+                        <img src="assets/magic_3.jpg" alt="Couple Close Up Portrait" class="align-top">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+
+                    <div class="frame frame-tall parallax-item" data-speed="0.07">
+                        <img src="assets/magic_6.jpg" alt="Cinematic Wedding Details">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+                    <div class="frame frame-medium parallax-item" data-speed="0.11">
+                        <img src="assets/magic_8.jpg" alt="Sunset Couple Silhouette" class="align-bottom">
+                        <div class="frame-overlay"><i data-lucide="maximize-2"></i></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="portfolio-cta fade-in-scroll">
+                <p>To see more <span class="script-font">magical moments</span>...</p>
+                <a href="https://www.instagram.com/magicmomentsphotography4u/" target="_blank"
+                    class="btn-cinema outline-btn">
+                    <i data-lucide="instagram"></i> Visit Our Instagram
+                </a>
+            </div>
+        </section>
+
+        <!-- Services (Dark Cards) -->
+        <section class="services-dark" id="services">
+            <div class="services-container">
+                <div class="services-intro fade-in-scroll">
+                    <h2 class="section-title">Director's <span class="script-font">Cut</span></h2>
+                    <p>Our tailored approaches to documenting your most profound milestones.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card fade-in-scroll" style="transition-delay: 0.1s;">
+                        <span class="service-number">01</span>
+                        <h3>Wedding Cinema & Stills</h3>
+                        <p>End-to-end luxury coverage blending timeless portraiture with raw emotion and feature-film
+                            grading.</p>
+                        <div class="card-line"></div>
+                    </div>
+                    <div class="service-card fade-in-scroll" style="transition-delay: 0.2s;">
+                        <span class="service-number">02</span>
+                        <h3>Pre-Wedding Epics</h3>
+                        <p>Conceptualized outdoor narratives shot in breathtaking locations before your big day.</p>
+                        <div class="card-line"></div>
+                    </div>
+                    <div class="service-card fade-in-scroll" style="transition-delay: 0.3s;">
+                        <span class="service-number">03</span>
+                        <h3>Gala coverage</h3>
+                        <p>High-end event documentation that ensures no fleeting glimmer of joy is lost in the crowd.
+                        </p>
+                        <div class="card-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Final Frame (Testimonials) -->
+        <section class="testimonials-cinema fade-in-scroll" id="reviews">
+            <div class="testimony-container">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">The <span class="script-font">Final Frame</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="reviews-slider">
+                    <div class="review-slide active">
+                        <div class="stars">★★★★★</div>
+                        <blockquote>"A visual masterpiece. Manoj didn't just capture our wedding; he directed a film
+                            where we were the stars."</blockquote>
+                        <cite>— Ananya & Rahul</cite>
+                    </div>
+
+                    <div class="review-slide">
+                        <div class="stars">★★★★★</div>
+                        <blockquote>"The attention to detail and cinematic lighting made every photo look like a movie
+                            poster. Breathtaking."</blockquote>
+                        <cite>— Priya & Siddharth</cite>
+                    </div>
+
+                    <div class="review-slide">
+                        <div class="stars">★★★★★</div>
+                        <blockquote>"They operated completely unseen, yet somehow managed to capture the most intimate,
+                            emotional depths of our celebration."</blockquote>
+                        <cite>— Meera & Karthik</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Manoj -->
+        <section class="about-cinema" id="about">
+            <div class="header-container">
+                <div class="logo">MagicMomentsphotography<span class="dot">.</span></div>
+            </div>
+            <div class="about-container">
+
+                <div class="about-visual fade-in-scroll">
+                    <div class="polaroid-wrap">
+                        <!-- Manoj's actual extracted profile picture -->
+                        <img src="assets/new_manoj.png" alt="Manoj" class="director-img">
+                        <div class="polaroid-text">The Eye</div>
+                    </div>
+                </div>
+
+                <div class="about-content fade-in-scroll">
+                    <h2 class="section-title">Meet <span class="script-font">Manoj</span></h2>
+                    <h3 class="role-title">Lead Cinematographer & Visionary</h3>
+                    <p class="about-bio">
+                        With an obsession for cinematic lighting and an unrelenting eye for detail, I founded Magic
+                        Moments Photography to change how love stories are remembered.
+                    </p>
+                    <p class="about-bio">
+                        I am not just a photographer; I am a director of your memories. My team and I operate
+                        discreetly, weaving into the fabric of your day to extract the unscripted, breathtaking reality
+                        of your celebration.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-num">500+</span>
+                            <span class="stat-label">Events Documented</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Cinematic Quality</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        </section>
+
+        <!-- FAQ Section (Coming Soon) -->
+        <section class="faq-cinema fade-in-scroll" id="faq">
+            <div class="faq-container">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Client <span class="script-font">Inquiries</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="coming-soon-banner">
+                    <i data-lucide="clock"></i>
+                    <h3>Coming Soon</h3>
+                    <p>We are currently curating a comprehensive guide to our cinematic process, travel rates, and
+                        delivery timelines.</p>
+                </div>
+
+                <div class="faq-accordion blur-reveal">
+                    <!-- Placeholder for future accordion items -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Do you travel internationally for events?</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What is the typical delivery timeline for our film?</h4>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call to Action -->
+        <section class="contact-finale" id="contact">
+            <div class="finale-content fade-in-scroll">
+                <h2>Ready to Cast Us?</h2>
+                <p>Fill out the form below to check our availability. Bookings are exclusively handled via WhatsApp.</p>
+
+                <form id="whatsappForm" class="booking-form">
+                    <div class="form-group">
+                        <input type="text" id="waName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="waEvent" placeholder="Event Type (e.g. Wedding, Pre-Wedding)" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" id="waDate" placeholder="Preferred Date" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="waMessage" rows="3" placeholder="Tell us a bit about your vision..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-cinema large-btn" style="width: 100%;">
+                        Send Request via WhatsApp
+                    </button>
+                    <p class="form-note">You will be redirected to WhatsApp to send these details.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="cinema-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo" style="font-size: 1.2rem;"><span>Magic</span>Momentsphotography</a>
+                <p class="brand-tagline">Cinematic emotions, frozen in time.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="https://www.instagram.com/magicmomentsphotography4u/" target="_blank">Studio Instagram</a>
+                <a href="https://www.instagram.com/imfmanojmana/" target="_blank">Manoj's Instagram</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <a href="https://wa.me/94767983831" target="_blank">+94 76 798 3831</a>
+                <p style="margin-top: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                    14th lane, Kotahena St<br>Colombo 01300, Sri Lanka
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Magic Moments Photography. All Rights Reserved.</p>
+            <p>Designed with passion.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox for Image Viewer -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-close" id="lightboxClose"><i data-lucide="x"></i></div>
+        <img src="" alt="Fullscreen Mode" id="lightboxImg">
+    </div>
+
+    <!-- Theme Switcher UI -->
+    <div class="theme-switcher-container">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme Menu">
+            <i data-lucide="palette"></i>
+        </button>
+        <div class="theme-menu" id="themeMenu">
+            <div class="theme-option active" data-theme="theme-cinematic-default">
+                <span class="theme-color-preview" style="background: #e6c8b3;"></span>
+                <span class="theme-name">Cinematic Midnight</span>
+            </div>
+            <div class="theme-option" data-theme="theme-classic-film">
+                <span class="theme-color-preview" style="background: #d4af37;"></span>
+                <span class="theme-name">Classic Film</span>
+            </div>
+            <div class="theme-option" data-theme="theme-vintage-noir">
+                <span class="theme-color-preview" style="background: #c0c0c0;"></span>
+                <span class="theme-name">Vintage Noir</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Mobile Call Button -->
+    <a href="tel:+94767983831" class="mobile-call-btn">
+        <i data-lucide="phone"></i> Call Now
+    </a>
+
+    <!-- Back to Top Arrow -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
