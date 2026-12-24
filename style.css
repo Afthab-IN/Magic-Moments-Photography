@@ -211,6 +211,13 @@ body.loading {
     background-color: transparent;
 }
 
+/* Touch devices have no real cursor — hide the custom cursor so it doesn't
+   sit parked over the hero copy on mobile */
+@media (hover: none), (pointer: coarse) {
+    .cursor-dot,
+    .cursor-ring { display: none !important; }
+}
+
 
 /* Navigation */
 .cinema-nav {
@@ -1077,8 +1084,13 @@ body.loading {
 .footer-bottom {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     padding-top: 2rem;
+    padding-bottom: 1.25rem;
+    /* keep copyright + credit clear of the fixed corner buttons (palette / back-to-top) */
+    padding-inline: 4.25rem;
     color: #4a4d5e;
     font-size: 0.9rem;
 }
