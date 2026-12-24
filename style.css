@@ -174,6 +174,7 @@ body.loading {
 /* Custom Cursor - Viewfinder Style */
 .cursor-dot,
 .cursor-ring {
+    opacity: 0;
     position: fixed;
     top: 50%;
     left: 50%;
@@ -493,6 +494,8 @@ body.loading {
 .floating-gallery {
     padding: 6rem 4rem 12rem;
     background-color: #0d0e15;
+    /* the gallery is deliberately 110% wide; clip it so the page never scrolls sideways */
+    overflow-x: clip;
 }
 
 .section-title-wrap {
@@ -1434,21 +1437,81 @@ body.loading {
 }
 
 @media (max-width: 768px) {
+    /* Compact call pill on the right, palette on the left: one tidy row */
     .mobile-call-btn {
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 8px;
+        left: auto;
+        right: 16px;
+        bottom: max(16px, env(safe-area-inset-bottom));
+        transform: none;
+        padding: 0.8rem 1.4rem;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    .mobile-call-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .theme-switcher-container {
+        left: 16px;
+        bottom: max(16px, env(safe-area-inset-bottom));
+    }
+
+    .theme-toggle-btn {
+        width: 48px;
+        height: 48px;
     }
 
     .back-to-top {
-        bottom: 90px;
+        bottom: 84px;
         /* sit above the call button on mobile */
         right: 20px;
+        width: 46px;
+        height: 46px;
+    }
+
+    /* Phones: the four section links sit in a slim row under the name */
+    .cinema-nav,
+    .cinema-nav.scrolled {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 0.6rem;
+        padding: 1rem 1.25rem 0.8rem;
+    }
+
+    .social-links-nav {
+        display: none !important;
     }
 
     .nav-links {
-        display: none;
-        /* Add hamburger for production */
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        gap: 1.6rem;
+    }
+
+    .nav-item {
+        font-size: 0.78rem;
+        letter-spacing: 2px;
+        padding: 0.35rem 0;
+    }
+
+    .hero-left {
+        padding: 8.5rem 1.5rem 3rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .btn-cinema,
+    .link-cinema {
+        white-space: nowrap;
     }
 
     .hero-headline {
@@ -1475,5 +1538,31 @@ body.loading {
         flex-direction: column;
         gap: 1rem;
         text-align: center;
+    }
+}
+/* Custom cursor appears once a real mouse moves */
+body.has-mouse .cursor-dot,
+body.has-mouse .cursor-ring {
+    opacity: 1;
+}
+
+/* Keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[role="button"]:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }

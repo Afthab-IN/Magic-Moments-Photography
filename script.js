@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 el.classList.add('is-visible');
             });
         }, 500);
-    }, 1500);
+    }, 1000);
 
 
     /* --- 2. Custom Cinematic Cursor --- */
@@ -33,6 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const interactives = document.querySelectorAll(interactiveClasses);
 
     document.addEventListener('mousemove', (e) => {
+        if (!body.classList.contains('has-mouse')) body.classList.add('has-mouse');
         const x = e.clientX;
         const y = e.clientY;
 
@@ -93,7 +94,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const parallaxItems = document.querySelectorAll('.parallax-item');
     const heroImgWrap = document.querySelector('.hero-img-wrap');
 
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.addEventListener('scroll', () => {
+        if (reduceMotion) return;
         const scrolled = window.scrollY;
 
         // Request animation frame for performance

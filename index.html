@@ -7,6 +7,26 @@
     <title>Magic Moments Photography</title>
     <meta name="description"
         content="Cinematic wedding & events photography by Manoj. Capturing your timeless connections.">
+    <meta name="theme-color" content="#0a0b10">
+    <link rel="canonical" href="https://magic-moments-photo.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Magic Moments Photography">
+    <meta property="og:title" content="Magic Moments Photography | Cinematic Romance, Colombo">
+    <meta property="og:description"
+        content="Cinematic wedding & events photography by Manoj. Capturing your timeless connections.">
+    <meta property="og:url" content="https://magic-moments-photo.vercel.app/">
+    <meta property="og:image" content="https://magic-moments-photo.vercel.app/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Magic Moments Photography: Cinematic Romance, Colombo, Sri Lanka">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Magic Moments Photography | Cinematic Romance, Colombo">
+    <meta name="twitter:description"
+        content="Cinematic wedding & events photography by Manoj. Capturing your timeless connections.">
+    <meta name="twitter:image" content="https://magic-moments-photo.vercel.app/og.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="style.css">
 
     <!-- Cinematic Fonts -->
@@ -15,8 +35,6 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Oswald:wght@300;400;500;700&family=Pinyon+Script&display=swap"
         rel="stylesheet">
-
-    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body class="loading">
@@ -32,7 +50,7 @@
         <div class="loader-curtain left" id="loaderLeft"></div>
         <div class="loader-curtain right" id="loaderRight"></div>
         <div class="loader-content">
-            <h1 class="loader-text">Magic <span class="script-font">Moments</span></h1>
+            <div class="loader-text" aria-hidden="true">Magic <span class="script-font">Moments</span></div>
         </div>
     </div>
 
@@ -48,7 +66,7 @@
             <a href="#contact" class="nav-item">Book</a>
         </div>
         <div class="social-links-nav" style="display: flex; align-items: center; gap: 1rem;">
-            <a href="https://www.instagram.com/magicmomentsphotography4u/" target="_blank"><i
+            <a href="https://www.instagram.com/magicmomentsphotography4u/" target="_blank" rel="noopener" aria-label="Instagram"><i
                     data-lucide="instagram"></i></a>
         </div>
     </nav>
@@ -372,7 +390,7 @@
 
     <!-- Lightbox for Image Viewer -->
     <div class="lightbox" id="lightbox">
-        <div class="lightbox-close" id="lightboxClose"><i data-lucide="x"></i></div>
+        <div class="lightbox-close" id="lightboxClose" role="button" tabindex="0" aria-label="Close"><i data-lucide="x"></i></div>
         <img src="" alt="Fullscreen Mode" id="lightboxImg">
     </div>
 
@@ -398,7 +416,7 @@
     </div>
 
     <!-- Floating Mobile Call Button -->
-    <a href="tel:+94767983831" class="mobile-call-btn">
+    <a href="tel:+94767983831" class="mobile-call-btn" aria-label="Call Magic Moments Photography">
         <i data-lucide="phone"></i> Call Now
     </a>
 
@@ -407,6 +425,7 @@
         <i data-lucide="arrow-up"></i>
     </button>
 
+    <script src="https://unpkg.com/lucide@1.96.0/dist/umd/lucide.min.js"></script>
     <script src="script.js"></script>
     <script>
         lucide.createIcons();
